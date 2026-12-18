@@ -1,7 +1,7 @@
 // PlanoraMed — strona projektu: język PL/EN, pojawianie się sekcji, pokaz ekranów, nawigacja.
 (() => {
   // Adres do przycisków „Umów pokaz” / „Napisz do nas”. Pusty = przyciski prowadzą do sekcji kontaktu.
-  const CONTACT_EMAIL = '';
+  const CONTACT_EMAIL = 'planoramed@gmail.com';
 
   document.documentElement.classList.add('js');
   const $ = (s, el = document) => el.querySelector(s);
