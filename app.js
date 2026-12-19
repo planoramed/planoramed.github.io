@@ -1,6 +1,6 @@
 // PlanoraMed — strona projektu: język PL/EN, pojawianie się sekcji, pokaz ekranów, nawigacja.
 (() => {
-  // Adres do przycisków „Umów pokaz” / „Napisz do nas”. Pusty = przyciski prowadzą do sekcji kontaktu.
+  // Adres do przycisków „Kontakt” / „Napisz do nas”. Pusty = przyciski prowadzą do sekcji kontaktu.
   const CONTACT_EMAIL = 'planoramed@gmail.com';
 
   document.documentElement.classList.add('js');
@@ -11,11 +11,11 @@
   const EN = {
     skip: 'Skip to content',
     'nav.modules': 'Modules', 'nav.tour': 'Product tour', 'nav.security': 'Security', 'nav.roadmap': 'Roadmap', 'nav.deploy': 'Deployment',
-    'cta.demo': 'Book a demo', 'cta.tour': 'See how it works', 'cta.write': 'Contact us',
+    'cta.contact': 'Contact', 'cta.tour': 'See how it works', 'cta.write': 'Contact us',
     'hero.eyebrow': 'For maternity ward front desks',
     'hero.title': 'Every room, every stay<br><span>and every payment in one place</span>',
     'hero.lead': 'PlanoraMed organises the front desk: room calendar, stay reservations, billing and patient records. Installed on a server in your facility: patient data never leaves the hospital.',
-    'hero.note': 'Screenshots from the working application, sample data.',
+    'hero.note': 'A project in development. Screenshots from the working application, sample data.',
     'float.paid': 'Paid', 'float.stay': 'Stay in 2 rooms', 'float.stay2': 'billed together',
     'facts.1t': 'Encrypted PESEL', 'facts.1d': 'and masked on screen',
     'facts.2t': 'Audit log', 'facts.2d': 'who, what and when, cannot be deleted',
@@ -69,7 +69,7 @@
     'rm4.d': 'Choice of midwife, “My patients” view',
     'rm5.t': 'Antenatal classes', 'rm5.d': 'Classes, sign-ups with a seat limit, attendance',
     'rm.note': 'The plan may change; we set the order based on what clinics need.',
-    'cta.title': 'See PlanoraMed with your clinic’s data', 'cta.mail': 'or directly:', 'cta.sub': 'We will walk you through the whole process: from booking, through billing, to the stay confirmation.',
+    'cta.title': 'PlanoraMed is being built now', 'cta.mail': 'or directly:', 'cta.sub': 'This is a project in development. Have a question, feedback or an idea for what it should include? Get in touch.',
     foot: 'Screenshots come from the application with sample data. The interface is in Polish.',
     'alt.calendar': 'PlanoraMed room calendar: eight rooms over December with coloured bars for patient stays.',
     'alt.reserve': 'New booking form with patient, room and dates, availability calendar and a summary of 1215 PLN.',
@@ -121,7 +121,7 @@
   }
 
   // kontakt
-  if (CONTACT_EMAIL) $$('[data-contact]').forEach((a) => { a.href = 'mailto:' + CONTACT_EMAIL + '?subject=' + encodeURIComponent('PlanoraMed — pokaz'); });
+  if (CONTACT_EMAIL) $$('[data-contact]').forEach((a) => { a.href = 'mailto:' + CONTACT_EMAIL + '?subject=' + encodeURIComponent('PlanoraMed'); });
 
   // pojawianie się sekcji przy przewijaniu (z lekkim opóźnieniem dla elementów w jednym rzędzie)
   const io = new IntersectionObserver((ents) => ents.forEach((e) => {
