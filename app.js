@@ -1,6 +1,6 @@
 // PlanoraMed — strona projektu: język PL/EN, pojawianie się sekcji, pokaz ekranów, nawigacja.
 (() => {
-  // Adres do przycisków „Kontakt” / „Napisz do nas”. Pusty = przyciski prowadzą do sekcji kontaktu.
+  // Adres kontaktowy (przycisk „Kopiuj adres” w sekcji kontaktu).
   const CONTACT_EMAIL = 'planoramed@gmail.com';
 
   document.documentElement.classList.add('js');
@@ -16,7 +16,6 @@
     'hero.title': 'Every room, every stay<br><span>and every payment in one place</span>',
     'hero.lead': 'PlanoraMed organises the front desk: room calendar, stay reservations, billing and patient records. Installed on a server in your facility: patient data never leaves the hospital.',
     'hero.note': 'A project in development. Screenshots from the working application, sample data.',
-    'float.paid': 'Paid', 'float.stay': 'Stay in 2 rooms', 'float.stay2': 'billed together',
     'facts.1t': 'Encrypted PESEL', 'facts.1d': 'and masked on screen',
     'facts.2t': 'Audit log', 'facts.2d': 'who, what and when, cannot be deleted',
     'facts.3t': 'Two-factor sign-in', 'facts.3d': 'with recovery codes',
@@ -69,7 +68,7 @@
     'rm4.d': 'Choice of midwife, “My patients” view',
     'rm5.t': 'Antenatal classes', 'rm5.d': 'Classes, sign-ups with a seat limit, attendance',
     'rm.note': 'The plan may change; we set the order based on what clinics need.',
-    'cta.title': 'PlanoraMed is being built now', 'cta.mail': 'or directly:', 'cta.sub': 'This is a project in development. Have a question, feedback or an idea for what it should include? Get in touch.',
+    'cta.title': 'PlanoraMed is being built now', 'cta.copy': 'Copy address', 'cta.copied': 'Address copied. Paste it into your email.', 'cta.sub': 'This is a project in development. Have a question, feedback or an idea for what it should include? Get in touch.',
     foot: 'Screenshots come from the application with sample data. The interface is in Polish.',
     'alt.calendar': 'PlanoraMed room calendar: eight rooms over December with coloured bars for patient stays.',
     'alt.reserve': 'New booking form with patient, room and dates, availability calendar and a summary of 1215 PLN.',
@@ -106,6 +105,7 @@
     'Dane kliniki, dokumenty, zasady logowania i limity: zmiana działa od razu i trafia do dziennika.',
   ];
 
+  PL['cta.copied'] = 'Adres skopiowany. Wklej go w swojej poczcie.';
   let lang = 'pl';
   const t = (k) => (lang === 'en' ? EN[k] : PL[k]) ?? PL[k];
   function setLang(l) {
@@ -121,7 +121,14 @@
   }
 
   // kontakt
-  if (CONTACT_EMAIL) $$('[data-contact]').forEach((a) => { a.href = 'mailto:' + CONTACT_EMAIL + '?subject=' + encodeURIComponent('PlanoraMed'); });
+  // przyciski kontaktu przewijają do sekcji z adresem (mailto bez programu pocztowego nic nie robi), tam „Kopiuj adres”
+  const copied = $('[data-copied]');
+  $$('[data-copy]').forEach((b) => b.addEventListener('click', async () => {
+    const v = b.dataset.copy || CONTACT_EMAIL;
+    try { await navigator.clipboard.writeText(v); }
+    catch { const r = document.createRange(); r.selectNodeContents($('.mail-addr')); const sel = getSelection(); sel.empty(); sel.addRange(r); document.execCommand('copy'); }
+    copied.textContent = t('cta.copied');
+  }));
 
   // pojawianie się sekcji przy przewijaniu (z lekkim opóźnieniem dla elementów w jednym rzędzie)
   const io = new IntersectionObserver((ents) => ents.forEach((e) => {

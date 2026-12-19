@@ -10,7 +10,7 @@
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/favicon-180.png">
 <link rel="preload" href="assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=6">
+<link rel="stylesheet" href="styles.css?v=8">
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">Przejdź do treści</a>
@@ -55,8 +55,6 @@
           <div class="bar"><i></i><i></i><i></i><span>planoramed / kalendarz</span></div>
           <img src="assets/img/full-kalendarz.png" width="1920" height="1080" alt="" data-i18n-alt="alt.calendar" fetchpriority="high">
         </div>
-        <div class="float f1 reveal" aria-hidden="true"><b data-i18n="float.paid">Opłacono</b><span>2480,00 zł</span></div>
-        <div class="float f2 reveal" aria-hidden="true"><b data-i18n="float.stay">Pobyt w 2 pokojach</b><span data-i18n="float.stay2">rozliczony razem</span></div>
       </div>
       <p class="note" data-i18n="hero.note">Projekt w rozwoju. Zrzuty z działającej aplikacji, dane przykładowe.</p>
     </div>
@@ -217,8 +215,8 @@
     <div class="wrap cta-in reveal">
       <h2 data-i18n="cta.title">PlanoraMed powstaje teraz</h2>
       <p data-i18n="cta.sub">To projekt w trakcie rozwoju. Masz pytanie, uwagę albo pomysł, co powinno w nim się znaleźć? Napisz do nas.</p>
-      <a class="btn light" data-contact href="#kontakt" data-i18n="cta.write">Napisz do nas</a>
-      <p class="mail"><span data-i18n="cta.mail">albo bezpośrednio:</span> <a href="mailto:planoramed@gmail.com">planoramed@gmail.com</a></p>
+      <div class="mailbox"><a class="mail-addr" href="mailto:planoramed@gmail.com">planoramed@gmail.com</a><button type="button" class="btn light" data-copy="planoramed@gmail.com" data-i18n="cta.copy">Kopiuj adres</button></div>
+      <p class="mail" role="status" aria-live="polite" data-copied></p>
     </div>
   </section>
 </main>
@@ -236,6 +234,6 @@
     <span data-i18n="foot">Zrzuty ekranu pochodzą z aplikacji z danymi przykładowymi. Interfejs w języku polskim.</span>
   </div>
 </footer>
-<script src="app.js?v=6"></script>
+<script src="app.js?v=8"></script>
 </body>
 </html>
