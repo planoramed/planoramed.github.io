@@ -23,7 +23,7 @@
     'facts.4t': 'Your server', 'facts.4d': 'data stays with the clinic',
     'mod.eyebrow': 'Modules', 'mod.title': 'Everything the front desk needs',
     'mod.sub': 'Modules work together: a reservation appears in the calendar at once, a payment on the patient record, and every change in the log.',
-    'm1.t': 'Room booking', 'm1.d': 'A month-long calendar of all rooms, booking in a single form, a stay across several rooms billed together.',
+    'lb.close': 'Close', 'm1.t': 'Room booking', 'm1.d': 'A month-long calendar of all rooms, booking in a single form, a stay across several rooms billed together.',
     'm2.t': 'Payments and billing', 'm2.d': 'Total, paid, due. Every night and add-on itemised, payment history, discounts, corrections and refunds with a full trail.',
     'm3.t': 'Patient record', 'm3.d': 'All stays, expected delivery date and the total amount due. The PESEL number visible only to authorised staff.',
     'm4.t': 'Documents and PDF', 'm4.d': 'Stay confirmation with clinic details and logo, and signature fields configured in settings.',
@@ -177,6 +177,19 @@
     if (e.isIntersecting) navLinks.forEach((a) => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
   }), { rootMargin: '-45% 0px -50% 0px' });
   $$('#moduly, #pokaz, #bezpieczenstwo, #plan').forEach((s) => spy.observe(s));
+
+  // powiększenie wycinka ekranu po kliknięciu; Esc, przycisk i kliknięcie w tło zamykają
+  const lb = $(".lb"), lbImg = $(".lb img"), lbTitle = $("#lb-title");
+  let lbFrom = null;
+  $$(".shot").forEach((b) => b.addEventListener("click", () => {
+    lbFrom = b;
+    const title = b.closest(".mod").querySelector("h3").textContent;
+    lbTitle.textContent = title; lbImg.src = b.dataset.full; lbImg.alt = title;
+    lb.showModal();
+  }));
+  $(".lb-close").addEventListener("click", () => lb.close());
+  lb.addEventListener("click", (e) => { if (e.target === lb) lb.close(); });
+  lb.addEventListener("close", () => { if (lbFrom) lbFrom.focus(); });
 
   // język: ?lang=en w adresie, potem zapamiętany wybór, potem język przeglądarki
   $$('.lang button').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.lang)));

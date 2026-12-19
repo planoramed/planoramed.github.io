@@ -10,7 +10,7 @@
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/favicon-180.png">
 <link rel="preload" href="assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=3">
+<link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">Przejdź do treści</a>
@@ -78,17 +78,17 @@
       <h2 class="reveal" data-i18n="mod.title">Wszystko, czego potrzebuje recepcja</h2>
       <p class="sub reveal" data-i18n="mod.sub">Moduły działają razem: rezerwacja od razu widać w kalendarzu, wpłata w karcie pacjentki, a każda zmiana w dzienniku.</p>
       <div class="grid mods">
-        <article class="mod reveal"><div class="shot"><img src="assets/img/mod-kalendarz.png" alt="" width="800" height="364" loading="lazy" decoding="async"></div>
+        <article class="mod reveal"><button type="button" class="shot" data-full="assets/img/full-kalendarz.png"><img src="assets/img/mod-kalendarz.png" alt="" width="800" height="364" loading="lazy" decoding="async"></button>
           <h3 data-i18n="m1.t">Rejestracja pokoi</h3><p data-i18n="m1.d">Kalendarz wszystkich pokoi na cały miesiąc, rezerwacja w jednym formularzu, pobyt w kilku pokojach rozliczany razem.</p></article>
-        <article class="mod reveal"><div class="shot"><img src="assets/img/mod-platnosci.png" alt="" width="800" height="364" loading="lazy" decoding="async"></div>
+        <article class="mod reveal"><button type="button" class="shot" data-full="assets/img/c-podglad.png"><img src="assets/img/mod-platnosci.png" alt="" width="800" height="364" loading="lazy" decoding="async"></button>
           <h3 data-i18n="m2.t">Płatności i rozliczenia</h3><p data-i18n="m2.d">Razem, wpłacono, do zapłaty. Każda doba i dodatek osobno, historia wpłat, rabaty, korekty i zwroty z pełnym śladem.</p></article>
-        <article class="mod reveal"><div class="shot"><img src="assets/img/mod-karta.png" alt="" width="800" height="364" loading="lazy" decoding="async"></div>
+        <article class="mod reveal"><button type="button" class="shot" data-full="assets/img/c-karta.png"><img src="assets/img/mod-karta.png" alt="" width="800" height="364" loading="lazy" decoding="async"></button>
           <h3 data-i18n="m3.t">Karta pacjentki</h3><p data-i18n="m3.d">Wszystkie pobyty, planowany termin porodu i łączna kwota do zapłaty. PESEL widoczny tylko dla uprawnionych.</p></article>
-        <article class="mod reveal"><div class="shot"><img src="assets/img/mod-dokumenty.png" alt="" width="800" height="364" loading="lazy" decoding="async"></div>
+        <article class="mod reveal"><button type="button" class="shot" data-full="assets/img/c-dokumenty.png"><img src="assets/img/mod-dokumenty.png" alt="" width="800" height="364" loading="lazy" decoding="async"></button>
           <h3 data-i18n="m4.t">Dokumenty i PDF</h3><p data-i18n="m4.d">Potwierdzenie pobytu z danymi i logo kliniki oraz miejscami na podpisy ustawianymi w parametrach.</p></article>
-        <article class="mod reveal"><div class="shot"><img src="assets/img/mod-import.png" alt="" width="800" height="364" loading="lazy" decoding="async"></div>
+        <article class="mod reveal"><button type="button" class="shot" data-full="assets/img/c-import.png"><img src="assets/img/mod-import.png" alt="" width="800" height="364" loading="lazy" decoding="async"></button>
           <h3 data-i18n="m5.t">Import z Excela</h3><p data-i18n="m5.d">Przeniesienie rezerwacji z arkusza: podgląd przed zapisem, zajęte pokoje i powtórki wskazane od razu.</p></article>
-        <article class="mod reveal"><div class="shot"><img src="assets/img/mod-uprawnienia.png" alt="" width="800" height="364" loading="lazy" decoding="async"></div>
+        <article class="mod reveal"><button type="button" class="shot" data-full="assets/img/c-grupy.png"><img src="assets/img/mod-uprawnienia.png" alt="" width="800" height="364" loading="lazy" decoding="async"></button>
           <h3 data-i18n="m6.t">Uprawnienia i dziennik</h3><p data-i18n="m6.d">Gotowe grupy (recepcja, rozliczenia, kierownik), wyjątki dla pojedynczych osób, dziennik zmian z wartościami przed i po.</p></article>
       </div>
 
@@ -200,12 +200,19 @@
   </section>
 </main>
 
+<dialog class="lb" aria-labelledby="lb-title">
+  <div class="lb-box">
+    <div class="lb-head"><h3 id="lb-title"></h3><button type="button" class="lb-close" data-i18n="lb.close">Zamknij</button></div>
+    <img alt="">
+  </div>
+</dialog>
+
 <footer class="foot">
   <div class="wrap foot-in">
     <span>Planora<em>Med</em></span>
     <span data-i18n="foot">Zrzuty ekranu pochodzą z aplikacji z danymi przykładowymi. Interfejs w języku polskim.</span>
   </div>
 </footer>
-<script src="app.js?v=3"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>
