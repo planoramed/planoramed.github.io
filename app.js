@@ -121,8 +121,29 @@
   }
 
   // kontakt
-  // FAQ: otwarcie jednego pytania zamyka pozostałe (name na details działa w nowych przeglądarkach, to dla starszych)
-  $$('.faq details').forEach((d) => d.addEventListener('toggle', () => { if (d.open) $$('.faq details').forEach((o) => { if (o !== d) o.open = false; }); }));
+  // FAQ: odpowiedź wysuwa się w dół i chowa w górę; otwarcie jednego pytania zamyka pozostałe
+  const faqs = $$('.faq details');
+  function faqSet(d, open) {
+    const body = d.querySelector('p');
+    d.dataset.state = open ? 'open' : 'closed';
+    if (reduced) { d.open = open; return; }
+    body.getAnimations().forEach((a) => a.cancel());
+    if (open) {
+      d.open = true;
+      const h = body.scrollHeight;
+      body.animate([{ height: '0px', paddingBottom: '0px', opacity: 0 }, { height: h + 'px', paddingBottom: '18px', opacity: 1 }], { duration: 220, easing: 'cubic-bezier(.2, .8, .2, 1)' });
+    } else {
+      const h = body.scrollHeight;
+      const a = body.animate([{ height: h + 'px', paddingBottom: '18px', opacity: 1 }, { height: '0px', paddingBottom: '0px', opacity: 0 }], { duration: 160, easing: 'cubic-bezier(.4, 0, .2, 1)' });
+      a.onfinish = () => { if (d.dataset.state === 'closed') d.open = false; };
+    }
+  }
+  faqs.forEach((d) => d.querySelector('summary').addEventListener('click', (e) => {
+    e.preventDefault();
+    const willOpen = d.dataset.state !== 'open';
+    if (willOpen) faqs.forEach((o) => { if (o !== d && o.dataset.state === 'open') faqSet(o, false); });
+    faqSet(d, willOpen);
+  }));
   // przyciski kontaktu przewijają do sekcji z adresem (mailto bez programu pocztowego nic nie robi), tam „Kopiuj adres”
   const copied = $('[data-copied]');
   $$('[data-copy]').forEach((b) => b.addEventListener('click', async () => {

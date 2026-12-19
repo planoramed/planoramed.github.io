@@ -242,7 +242,7 @@ a { color: inherit; }
 .faq summary::after { content: '+'; font-size: 22px; line-height: 1; color: var(--pink-d); transition: transform var(--dur-2) var(--ease-out); }
 .faq details[open] summary::after { transform: rotate(45deg); }
 .faq summary:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; border-radius: var(--r); }
-.faq details p { margin: 0; padding: 0 20px 18px; color: var(--muted); }
+.faq details p { margin: 0; padding: 0 20px 18px; color: var(--muted); overflow: hidden; }
 .mailbox { display: flex; gap: 14px; align-items: center; justify-content: center; flex-wrap: wrap; }
 .cta-in p.mail { margin: 22px auto 0; font-size: 15px; }
 .cta-in p.mail b { color: #fff; }
