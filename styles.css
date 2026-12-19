@@ -65,9 +65,7 @@ a { color: inherit; }
 .hero h1 span { color: var(--blue); }
 .lead { font-size: clamp(17px, 1.6vw, 20px); color: var(--muted); max-width: 720px; margin: 22px auto 0; }
 .hero-cta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 32px; }
-.hero-shot { position: relative; margin: 56px auto 0; max-width: 1100px; perspective: 1600px; }
-.hero-shot .frame { transform: rotateX(8deg) scale(.96); transform-origin: 50% 0; transition: transform 900ms var(--ease-out); }
-.hero-shot.in .frame { transform: rotateX(0) scale(1); }
+.hero-shot { position: relative; margin: 56px auto 0; max-width: 1100px; }
 .frame { background: #fff; border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); border: 1px solid var(--line); }
 .bar { display: flex; align-items: center; gap: 7px; height: 36px; padding: 0 14px; background: #f6f8fd; border-bottom: 1px solid var(--line); }
 .bar i { width: 11px; height: 11px; border-radius: 50%; background: #d7deee; }
