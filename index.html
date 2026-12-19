@@ -10,7 +10,7 @@
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/favicon-180.png">
 <link rel="preload" href="assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=10">
+<link rel="stylesheet" href="styles.css?v=11">
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">Przejdź do treści</a>
@@ -186,10 +186,10 @@
       </div>
       <div class="faq reveal">
         <h3 data-i18n="faq.title">Pytania działu IT</h3>
-        <details><summary data-i18n="faq1.q">Czego potrzebuje serwer?</summary><p data-i18n="faq1.a">Node.js, bazy PostgreSQL i serwera WWW z HTTPS (przykładowa konfiguracja Caddy jest w zestawie). Pierwszą konfigurację prowadzi instalator w przeglądarce, który po zakończeniu sam się wyłącza.</p></details>
-        <details><summary data-i18n="faq2.q">Czy PlanoraMed łączy się z systemem szpitalnym (HIS)?</summary><p data-i18n="faq2.a">Nie. PlanoraMed działa samodzielnie. Istniejące rezerwacje przenosi się importem z pliku Excel (CSV), z podglądem przed zapisem.</p></details>
-        <details><summary data-i18n="faq3.q">A RODO?</summary><p data-i18n="faq3.a">Dane pacjentek zostają na serwerze placówki, która jest ich administratorem. Komplet dokumentów RODO (opis przetwarzania i zabezpieczeń dla inspektora ochrony danych) przygotowujemy przed pierwszym wdrożeniem produkcyjnym.</p></details>
-        <details><summary data-i18n="faq4.q">Kto ma dostęp do PESEL?</summary><p data-i18n="faq4.a">Tylko osoby z osobnym uprawnieniem. Pozostali widzą numer zamaskowany, a każde odkrycie pełnego numeru trafia do dziennika.</p></details>
+        <details name="faq"><summary data-i18n="faq1.q">Czego potrzebuje serwer?</summary><p data-i18n="faq1.a">Node.js, bazy PostgreSQL i serwera WWW z HTTPS (przykładowa konfiguracja Caddy jest w zestawie). Pierwszą konfigurację prowadzi instalator w przeglądarce, który po zakończeniu sam się wyłącza.</p></details>
+        <details name="faq"><summary data-i18n="faq2.q">Czy PlanoraMed łączy się z systemem szpitalnym (HIS)?</summary><p data-i18n="faq2.a">Nie. PlanoraMed działa samodzielnie. Istniejące rezerwacje przenosi się importem z pliku Excel (CSV), z podglądem przed zapisem.</p></details>
+        <details name="faq"><summary data-i18n="faq3.q">A RODO?</summary><p data-i18n="faq3.a">Dane pacjentek zostają na serwerze placówki, która jest ich administratorem. Komplet dokumentów RODO (opis przetwarzania i zabezpieczeń dla inspektora ochrony danych) przygotowujemy przed pierwszym wdrożeniem produkcyjnym.</p></details>
+        <details name="faq"><summary data-i18n="faq4.q">Kto ma dostęp do PESEL?</summary><p data-i18n="faq4.a">Tylko osoby z osobnym uprawnieniem. Pozostali widzą numer zamaskowany, a każde odkrycie pełnego numeru trafia do dziennika.</p></details>
       </div>
     </div>
   </section>
@@ -234,6 +234,6 @@
     <span data-i18n="foot">Zrzuty ekranu pochodzą z aplikacji z danymi przykładowymi. Interfejs w języku polskim.</span>
   </div>
 </footer>
-<script src="app.js?v=10"></script>
+<script src="app.js?v=11"></script>
 </body>
 </html>

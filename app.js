@@ -121,6 +121,8 @@
   }
 
   // kontakt
+  // FAQ: otwarcie jednego pytania zamyka pozostałe (name na details działa w nowych przeglądarkach, to dla starszych)
+  $$('.faq details').forEach((d) => d.addEventListener('toggle', () => { if (d.open) $$('.faq details').forEach((o) => { if (o !== d) o.open = false; }); }));
   // przyciski kontaktu przewijają do sekcji z adresem (mailto bez programu pocztowego nic nie robi), tam „Kopiuj adres”
   const copied = $('[data-copied]');
   $$('[data-copy]').forEach((b) => b.addEventListener('click', async () => {
