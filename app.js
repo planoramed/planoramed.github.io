@@ -68,7 +68,7 @@
     'rm4.d': 'Choice of midwife, “My patients” view',
     'rm5.t': 'Antenatal classes', 'rm5.d': 'Classes, sign-ups with a seat limit, attendance',
     'rm.note': 'The plan may change; we set the order based on what clinics need.',
-    'cta.title': 'PlanoraMed is being built now', 'cta.copy': 'Copy address', 'cta.copied': 'Address copied. Paste it into your email.', 'cta.sub': 'This is a project in development. Have a question, feedback or an idea for what it should include? Get in touch.',
+    'cta.title': 'PlanoraMed is being built now', 'cta.gmail': 'Write in Gmail', 'cta.app': 'Email app', 'cta.addr': 'Address:', 'cta.copy': 'copy', 'cta.copied': 'Copied.', 'cta.sub': 'This is a project in development. Have a question, feedback or an idea for what it should include? Get in touch.',
     foot: 'Screenshots come from the application with sample data. The interface is in Polish.',
     'alt.calendar': 'PlanoraMed room calendar: eight rooms over December with coloured bars for patient stays.',
     'alt.reserve': 'New booking form with patient, room and dates, availability calendar and a summary of 1215 PLN.',
@@ -105,7 +105,7 @@
     'Dane kliniki, dokumenty, zasady logowania i limity: zmiana działa od razu i trafia do dziennika.',
   ];
 
-  PL['cta.copied'] = 'Adres skopiowany. Wklej go w swojej poczcie.';
+  PL['cta.copied'] = 'Skopiowano.';
   let lang = 'pl';
   const t = (k) => (lang === 'en' ? EN[k] : PL[k]) ?? PL[k];
   function setLang(l) {
@@ -126,7 +126,7 @@
   $$('[data-copy]').forEach((b) => b.addEventListener('click', async () => {
     const v = b.dataset.copy || CONTACT_EMAIL;
     try { await navigator.clipboard.writeText(v); }
-    catch { const r = document.createRange(); r.selectNodeContents($('.mail-addr')); const sel = getSelection(); sel.empty(); sel.addRange(r); document.execCommand('copy'); }
+    catch { const r = document.createRange(); r.selectNodeContents($('.cta-in p.mail b')); const sel = getSelection(); sel.empty(); sel.addRange(r); document.execCommand('copy'); }
     copied.textContent = t('cta.copied');
   }));
 

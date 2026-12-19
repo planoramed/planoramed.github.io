@@ -244,6 +244,10 @@ a { color: inherit; }
 .faq summary:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; border-radius: var(--r); }
 .faq details p { margin: 0; padding: 0 20px 18px; color: var(--muted); }
 .mailbox { display: flex; gap: 14px; align-items: center; justify-content: center; flex-wrap: wrap; }
-.mail-addr { color: #fff; font-weight: 700; font-size: 22px; text-decoration: underline; text-underline-offset: 4px; }
-.cta-in p.mail { margin: 14px auto 0; font-size: 15px; min-height: 1.6em; }
+.btn.onblue { background: rgba(255, 255, 255, .14); color: #fff; box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, .45); }
+.btn.onblue:hover { background: rgba(255, 255, 255, .24); }
+.cta-in p.mail { margin: 22px auto 0; font-size: 15px; }
+.cta-in p.mail b { color: #fff; }
+.linkbtn { background: none; border: 0; padding: 0; font: inherit; color: #fff; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.linkbtn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; border-radius: 4px; }
 @media (max-width: 860px) { .deps { grid-template-columns: 1fr; } }
