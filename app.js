@@ -10,7 +10,7 @@
 
   const EN = {
     skip: 'Skip to content',
-    'nav.modules': 'Modules', 'nav.tour': 'Product tour', 'nav.security': 'Security', 'nav.roadmap': 'Roadmap', 'nav.deploy': 'Deployment',
+    'nav.modules': 'Modules', 'nav.tour': 'Product tour', 'nav.security': 'Security', 'nav.roadmap': 'Roadmap', 'nav.deploy': 'Deployment', 'nav.about': 'About us',
     'cta.contact': 'Contact', 'cta.tour': 'See how it works', 'cta.write': 'Contact us',
     'hero.eyebrow': 'For maternity ward front desks',
     'hero.title': 'Every room, every stay<br><span>and every payment in one place</span>',
@@ -222,7 +222,7 @@
   const spy = new IntersectionObserver((ents) => ents.forEach((e) => {
     if (e.isIntersecting) navLinks.forEach((a) => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
   }), { rootMargin: '-45% 0px -50% 0px' });
-  $$('#moduly, #pokaz, #bezpieczenstwo, #wdrozenie, #plan').forEach((s) => spy.observe(s));
+  $$('#moduly, #bezpieczenstwo, #wdrozenie, #plan, #o-nas').forEach((s) => spy.observe(s));
 
   // powiększenie wycinka ekranu po kliknięciu; Esc, przycisk i kliknięcie w tło zamykają
   const lb = $(".lb"), lbImg = $(".lb img"), lbTitle = $("#lb-title");
