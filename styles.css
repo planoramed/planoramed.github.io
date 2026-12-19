@@ -99,8 +99,15 @@ a { color: inherit; }
 .mod { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 28px; transition: transform var(--dur-2) var(--ease-out), box-shadow var(--dur-2) var(--ease-out), border-color var(--dur-2); }
 .mod:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: #c9d5f3; }
 .mod p, .plan p { color: var(--muted); margin: 10px 0 0; font-size: 16px; }
-.ic { width: 48px; height: 48px; border-radius: 14px; background: var(--blue-l); display: grid; place-items: center; margin-bottom: 18px; }
-.ic svg { width: 24px; height: 24px; fill: none; stroke: var(--blue); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+/* wycinek prawdziwego ekranu zamiast ikony; brzegi wygaszone, żeby ucięty tekst nie wyglądał na błąd */
+.mod { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+.mod h3, .mod p { padding: 0 26px; }
+.mod p { padding-bottom: 26px; }
+.shot { position: relative; aspect-ratio: 800 / 364; background: var(--bg); border-bottom: 1px solid var(--line); overflow: hidden; margin-bottom: 20px; }
+.shot img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: left top; transition: transform var(--dur-3) var(--ease-out);
+  -webkit-mask-image: linear-gradient(to right, #000 82%, transparent), linear-gradient(to bottom, #000 78%, transparent); -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to right, #000 82%, transparent), linear-gradient(to bottom, #000 78%, transparent); mask-composite: intersect; }
+.mod:hover .shot img { transform: scale(1.04); }
 .planned { margin-top: 40px; background: var(--bg); border-radius: 22px; padding: 28px; }
 .planned-head { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 18px; }
 .planned-head p { margin: 0; color: var(--muted); }
