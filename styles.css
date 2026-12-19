@@ -251,3 +251,4 @@ a { color: inherit; }
 @media (max-width: 860px) { .deps { grid-template-columns: 1fr; } }
 .dep-link { display: inline-block; margin-top: 12px; font-weight: 700; color: var(--navy); text-decoration: underline; text-underline-offset: 3px; }
 .dep-link:hover { color: var(--pink-d); }
+.faq .dep-link { margin-top: 0; }

@@ -10,7 +10,7 @@
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/favicon-180.png">
 <link rel="preload" href="assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">Przejdź do treści</a>
@@ -193,6 +193,7 @@
         <details><summary data-i18n="faq2.q">Czy PlanoraMed łączy się z systemem szpitalnym (HIS)?</summary><p data-i18n="faq2.a">Nie. PlanoraMed działa samodzielnie. Istniejące rezerwacje przenosi się importem z pliku Excel (CSV), z podglądem przed zapisem.</p></details>
         <details><summary data-i18n="faq3.q">A RODO?</summary><p data-i18n="faq3.a">Dane pacjentek zostają na serwerze placówki, która jest ich administratorem. Samo to nie zapewnia zgodności z RODO: potrzebne są też zasady po stronie placówki, np. upoważnienia dla personelu i rejestr czynności przetwarzania. PlanoraMed daje do tego narzędzia: szyfrowany PESEL, uprawnienia i dziennik zmian. Opis przetwarzania i zabezpieczeń dla inspektora ochrony danych przygotowujemy przed pierwszym wdrożeniem produkcyjnym.</p></details>
         <details><summary data-i18n="faq5.q">Czy PESEL jest obowiązkowy?</summary><p data-i18n="faq5.a">Nie, domyślnie jest opcjonalny. Placówka sama decyduje w Parametrach: pole PESEL może być wymagane, opcjonalne albo całkiem wyłączone, wtedy znika z formularzy.</p></details>
+        <details><summary data-i18n="faq6.q">Jak wygląda szkolenie personelu?</summary><p data-i18n-html="faq6.a">Przy wdrożeniu szkolimy recepcję na stanowisku. Zostaje poradnik ze zrzutami ekranów i ulotki do druku: logowanie, nowa rezerwacja, rozliczenia, PESEL. <a class="dep-link" href="assets/PlanoraMed-poradnik-recepcji.pdf" target="_blank" rel="noopener">Pobierz poradnik dla recepcji (PDF)</a></p></details>
         <details><summary data-i18n="faq4.q">Kto ma dostęp do PESEL?</summary><p data-i18n="faq4.a">Tylko osoby z osobnym uprawnieniem. Pozostali widzą numer zamaskowany, a każde odkrycie pełnego numeru trafia do dziennika.</p></details>
       </div>
     </div>
@@ -247,6 +248,6 @@
     <span data-i18n="foot">Zrzuty ekranu pochodzą z aplikacji z danymi przykładowymi. Interfejs w języku polskim.</span>
   </div>
 </footer>
-<script src="app.js?v=17"></script>
+<script src="app.js?v=18"></script>
 </body>
 </html>
