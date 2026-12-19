@@ -10,7 +10,7 @@
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/favicon-180.png">
 <link rel="preload" href="assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=4">
+<link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">Przejdź do treści</a>
@@ -25,6 +25,7 @@
       <a href="#moduly" data-i18n="nav.modules">Moduły</a>
       <a href="#pokaz" data-i18n="nav.tour">Jak to wygląda</a>
       <a href="#bezpieczenstwo" data-i18n="nav.security">Bezpieczeństwo</a>
+      <a href="#wdrozenie" data-i18n="nav.deploy">Wdrożenie</a>
       <a href="#plan" data-i18n="nav.roadmap">Plan rozwoju</a>
     </nav>
     <div class="nav-act">
@@ -44,7 +45,7 @@
     <div class="wrap hero-in">
       <p class="eyebrow reveal" data-i18n="hero.eyebrow">Dla recepcji oddziałów położniczych</p>
       <h1 class="reveal" data-i18n-html="hero.title">Każdy pokój, każdy pobyt<br><span>i każda wpłata w jednym miejscu</span></h1>
-      <p class="lead reveal" data-i18n="hero.lead">PlanoraMed porządkuje pracę recepcji: kalendarz pokoi, rezerwacje pobytów, rozliczenia i karta pacjentki. Z szyfrowanym PESEL, uprawnieniami i dziennikiem zmian.</p>
+      <p class="lead reveal" data-i18n="hero.lead">PlanoraMed porządkuje pracę recepcji: kalendarz pokoi, rezerwacje pobytów, rozliczenia i karta pacjentki. Instalowany na serwerze w placówce: dane pacjentek nie wychodzą poza szpital.</p>
       <div class="hero-cta reveal">
         <a class="btn" data-contact href="#kontakt" data-i18n="cta.demo">Umów pokaz</a>
         <a class="btn ghost" href="#pokaz" data-i18n="cta.tour">Zobacz, jak działa</a>
@@ -67,7 +68,7 @@
       <div class="fact reveal"><b data-i18n="facts.1t">PESEL szyfrowany</b><span data-i18n="facts.1d">i maskowany na ekranie</span></div>
       <div class="fact reveal"><b data-i18n="facts.2t">Dziennik zmian</b><span data-i18n="facts.2d">kto, co i kiedy, bez możliwości usunięcia</span></div>
       <div class="fact reveal"><b data-i18n="facts.3t">Logowanie dwuetapowe</b><span data-i18n="facts.3d">z kodami awaryjnymi</span></div>
-      <div class="fact reveal"><b data-i18n="facts.4t">Twój serwer</b><span data-i18n="facts.4d">dane zostają u kliniki</span></div>
+      <div class="fact reveal"><b data-i18n="facts.4t">Na serwerze placówki</b><span data-i18n="facts.4d">bez chmury, dane zostają u Was</span></div>
     </div>
   </section>
 
@@ -79,17 +80,17 @@
       <p class="sub reveal" data-i18n="mod.sub">Moduły działają razem: rezerwacja od razu widać w kalendarzu, wpłata w karcie pacjentki, a każda zmiana w dzienniku.</p>
       <div class="grid mods">
         <article class="mod reveal"><button type="button" class="shot" data-full="assets/img/full-kalendarz.png"><img src="assets/img/mod-kalendarz.png" alt="" width="800" height="364" loading="lazy" decoding="async"></button>
-          <h3 data-i18n="m1.t">Rejestracja pokoi</h3><p data-i18n="m1.d">Kalendarz wszystkich pokoi na cały miesiąc, rezerwacja w jednym formularzu, pobyt w kilku pokojach rozliczany razem.</p></article>
+          <span class="mod-k" data-i18n="m1.k">Kalendarz pokoi</span><h3 data-i18n="m1.t">Wolne pokoje widać od razu</h3><p data-i18n="m1.d">Kalendarz wszystkich pokoi na cały miesiąc, rezerwacja w jednym formularzu, pobyt w kilku pokojach rozliczany razem.</p></article>
         <article class="mod reveal"><button type="button" class="shot" data-full="assets/img/c-podglad.png"><img src="assets/img/mod-platnosci.png" alt="" width="800" height="364" loading="lazy" decoding="async"></button>
-          <h3 data-i18n="m2.t">Płatności i rozliczenia</h3><p data-i18n="m2.d">Razem, wpłacono, do zapłaty. Każda doba i dodatek osobno, historia wpłat, rabaty, korekty i zwroty z pełnym śladem.</p></article>
+          <span class="mod-k" data-i18n="m2.k">Płatności i rozliczenia</span><h3 data-i18n="m2.t">Zawsze wiesz, ile wpłacono i ile zostało</h3><p data-i18n="m2.d">Razem, wpłacono, do zapłaty. Każda doba i dodatek osobno, historia wpłat, rabaty, korekty i zwroty z pełnym śladem.</p></article>
         <article class="mod reveal"><button type="button" class="shot" data-full="assets/img/c-karta.png"><img src="assets/img/mod-karta.png" alt="" width="800" height="364" loading="lazy" decoding="async"></button>
-          <h3 data-i18n="m3.t">Karta pacjentki</h3><p data-i18n="m3.d">Wszystkie pobyty, planowany termin porodu i łączna kwota do zapłaty. PESEL widoczny tylko dla uprawnionych.</p></article>
+          <span class="mod-k" data-i18n="m3.k">Karta pacjentki</span><h3 data-i18n="m3.t">Wszystkie pobyty pacjentki w jednym miejscu</h3><p data-i18n="m3.d">Wszystkie pobyty, planowany termin porodu i łączna kwota do zapłaty. PESEL widoczny tylko dla uprawnionych.</p></article>
         <article class="mod reveal"><button type="button" class="shot" data-full="assets/img/c-dokumenty.png"><img src="assets/img/mod-dokumenty.png" alt="" width="800" height="364" loading="lazy" decoding="async"></button>
-          <h3 data-i18n="m4.t">Dokumenty i PDF</h3><p data-i18n="m4.d">Potwierdzenie pobytu z danymi i logo kliniki oraz miejscami na podpisy ustawianymi w parametrach.</p></article>
+          <span class="mod-k" data-i18n="m4.k">Dokumenty i PDF</span><h3 data-i18n="m4.t">Potwierdzenie pobytu gotowe do podpisu</h3><p data-i18n="m4.d">Potwierdzenie pobytu z danymi i logo kliniki oraz miejscami na podpisy ustawianymi w parametrach.</p></article>
         <article class="mod reveal"><button type="button" class="shot" data-full="assets/img/c-import.png"><img src="assets/img/mod-import.png" alt="" width="800" height="364" loading="lazy" decoding="async"></button>
-          <h3 data-i18n="m5.t">Import z Excela</h3><p data-i18n="m5.d">Przeniesienie rezerwacji z arkusza: podgląd przed zapisem, zajęte pokoje i powtórki wskazane od razu.</p></article>
+          <span class="mod-k" data-i18n="m5.k">Import z Excela</span><h3 data-i18n="m5.t">Rezerwacje z arkusza bez przepisywania</h3><p data-i18n="m5.d">Przeniesienie rezerwacji z arkusza: podgląd przed zapisem, zajęte pokoje i powtórki wskazane od razu.</p></article>
         <article class="mod reveal"><button type="button" class="shot" data-full="assets/img/c-grupy.png"><img src="assets/img/mod-uprawnienia.png" alt="" width="800" height="364" loading="lazy" decoding="async"></button>
-          <h3 data-i18n="m6.t">Uprawnienia i dziennik</h3><p data-i18n="m6.d">Gotowe grupy (recepcja, rozliczenia, kierownik), wyjątki dla pojedynczych osób, dziennik zmian z wartościami przed i po.</p></article>
+          <span class="mod-k" data-i18n="m6.k">Uprawnienia i dziennik</span><h3 data-i18n="m6.t">Każdy widzi tylko to, czego potrzebuje</h3><p data-i18n="m6.d">Gotowe grupy (recepcja, rozliczenia, kierownik), wyjątki dla pojedynczych osób, dziennik zmian z wartościami przed i po.</p></article>
       </div>
 
       <div class="planned reveal">
@@ -161,16 +162,37 @@
     <div class="wrap sec-split">
       <div>
         <p class="eyebrow reveal" data-i18n="sec.eyebrow">Bezpieczeństwo</p>
-        <h2 class="reveal" data-i18n="sec.title">Dane pacjentek pod ochroną od pierwszego dnia</h2>
+        <h2 class="reveal" data-i18n="sec.title">Dane pacjentek pod kontrolą placówki</h2>
         <ul class="checks">
           <li class="reveal" data-i18n="sec.1">PESEL szyfrowany w bazie i maskowany na ekranie; pełny numer tylko z uprawnieniem</li>
           <li class="reveal" data-i18n="sec.2">Blokada konta po kilku błędnych próbach i logowanie dwuetapowe</li>
           <li class="reveal" data-i18n="sec.3">Uprawnienia sprawdzane przez serwer, nie tylko ukryte przyciski</li>
           <li class="reveal" data-i18n="sec.4">Dziennik: kto co oglądał i zmieniał, z wartościami przed i po</li>
-          <li class="reveal" data-i18n="sec.5">Testy penetracyjne i testy bezpieczeństwa przy każdym wydaniu</li>
+          <li class="reveal" data-i18n="sec.5">Automatyczne testy bezpieczeństwa przy każdym wydaniu: logowanie, uprawnienia, PESEL i płatności</li>
         </ul>
       </div>
       <div class="pic reveal"><img src="assets/img/c-logowanie.png" alt="" data-i18n-alt="alt.login" loading="lazy" width="2040" height="2500"></div>
+    </div>
+  </section>
+
+  <!-- WDROŻENIE -->
+  <section class="sec" id="wdrozenie">
+    <div class="wrap">
+      <p class="eyebrow reveal" data-i18n="dep.eyebrow">Wdrożenie</p>
+      <h2 class="reveal" data-i18n="dep.title">Instalacja na serwerze w placówce</h2>
+      <p class="sub reveal" data-i18n="dep.sub">PlanoraMed nie jest usługą w chmurze. Aplikację instaluje się na serwerze szpitala lub kliniki, w jej sieci. Recepcja pracuje w przeglądarce, a dane zostają na miejscu.</p>
+      <div class="grid deps">
+        <article class="dep reveal"><h3 data-i18n="dep1.t">Gdzie są dane</h3><p data-i18n="dep1.d">Baza danych na serwerze placówki, połączenie z przeglądarką szyfrowane (HTTPS). Producent nie ma dostępu do danych, jeśli placówka sama go nie udzieli.</p></article>
+        <article class="dep reveal"><h3 data-i18n="dep2.t">Kopie zapasowe</h3><p data-i18n="dep2.d">Kopie bazy robi dział IT placówki według instrukcji z dokumentacji. Klucz szyfrujący PESEL przechowuje się osobno od kopii bazy.</p></article>
+        <article class="dep reveal"><h3 data-i18n="dep3.t">Aktualizacje</h3><p data-i18n="dep3.d">Każda wersja ma opis zmian i listę kroków przed instalacją. Aktualizacja nie usuwa historii: rezerwacje, wpłaty i dziennik zostają.</p></article>
+      </div>
+      <div class="faq reveal">
+        <h3 data-i18n="faq.title">Pytania działu IT</h3>
+        <details><summary data-i18n="faq1.q">Czego potrzebuje serwer?</summary><p data-i18n="faq1.a">Node.js, bazy PostgreSQL i serwera WWW z HTTPS (przykładowa konfiguracja Caddy jest w zestawie). Pierwszą konfigurację prowadzi instalator w przeglądarce, który po zakończeniu sam się wyłącza.</p></details>
+        <details><summary data-i18n="faq2.q">Czy PlanoraMed łączy się z systemem szpitalnym (HIS)?</summary><p data-i18n="faq2.a">Nie. PlanoraMed działa samodzielnie. Istniejące rezerwacje przenosi się importem z pliku Excel (CSV), z podglądem przed zapisem.</p></details>
+        <details><summary data-i18n="faq3.q">A RODO?</summary><p data-i18n="faq3.a">Dane pacjentek zostają na serwerze placówki, która jest ich administratorem. Komplet dokumentów RODO (opis przetwarzania i zabezpieczeń dla inspektora ochrony danych) przygotowujemy przed pierwszym wdrożeniem produkcyjnym.</p></details>
+        <details><summary data-i18n="faq4.q">Kto ma dostęp do PESEL?</summary><p data-i18n="faq4.a">Tylko osoby z osobnym uprawnieniem. Pozostali widzą numer zamaskowany, a każde odkrycie pełnego numeru trafia do dziennika.</p></details>
+      </div>
     </div>
   </section>
 
@@ -182,7 +204,7 @@
       <ol class="road">
         <li class="st done reveal"><span class="dot"></span><div><b>v1.0 – 1.3 beta</b><em data-i18n="rm.done">Wydane</em><h3 data-i18n="rm1.t">Fundamenty</h3><p data-i18n="rm1.d">Kalendarz, rezerwacje, płatności, szyfrowany PESEL, uprawnienia, 2FA, import, pobyt w kilku pokojach</p></div></li>
         <li class="st now reveal"><span class="dot"></span><div><b>v1.3</b><em data-i18n="rm.now">W przygotowaniu</em><h3 data-i18n="rm2.t">Wygoda recepcji</h3><p data-i18n="rm2.d">Nowe statystyki, kalendarz przewijany rolką, zameldowanie od dnia przyjazdu</p></div></li>
-        <li class="st reveal"><span class="dot"></span><div><b>v2.0</b><em data-i18n="rm.next">Następne</em><h3 data-i18n="rm3.t">Wersja produkcyjna</h3><p data-i18n="rm3.d">HTTPS na serwerze kliniki, kopie zapasowe, dokumenty RODO</p></div></li>
+        <li class="st reveal"><span class="dot"></span><div><b>v2.0</b><em data-i18n="rm.next">Następne</em><h3 data-i18n="rm3.t">Pakiet dla działu IT</h3><p data-i18n="rm3.d">Instalacja krok po kroku, kopie zapasowe, dokumenty RODO dla inspektora ochrony danych</p></div></li>
         <li class="st reveal"><span class="dot"></span><div><b>v2.1</b><em data-i18n="rm.plan">W planie</em><h3 data-i18n="p1.t">Dodatkowe świadczenie pielęgnacyjne</h3><p data-i18n="rm4.d">Wybór położnej, widok „Moje pacjentki”</p></div></li>
         <li class="st reveal"><span class="dot"></span><div><b>v2.2</b><em data-i18n="rm.plan">W planie</em><h3 data-i18n="rm5.t">Szkoła rodzenia</h3><p data-i18n="rm5.d">Zajęcia, zapisy z limitem miejsc, lista obecności</p></div></li>
       </ol>
@@ -196,6 +218,7 @@
       <h2 data-i18n="cta.title">Zobacz PlanoraMed na danych swojej kliniki</h2>
       <p data-i18n="cta.sub">Pokażemy cały proces: od rezerwacji, przez rozliczenie, po potwierdzenie pobytu.</p>
       <a class="btn light" data-contact href="#kontakt" data-i18n="cta.write">Napisz do nas</a>
+      <p class="mail"><span data-i18n="cta.mail">albo bezpośrednio:</span> <a href="mailto:planoramed@gmail.com">planoramed@gmail.com</a></p>
     </div>
   </section>
 </main>
@@ -213,6 +236,6 @@
     <span data-i18n="foot">Zrzuty ekranu pochodzą z aplikacji z danymi przykładowymi. Interfejs w języku polskim.</span>
   </div>
 </footer>
-<script src="app.js?v=4"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>

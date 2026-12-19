@@ -232,3 +232,24 @@ a { color: inherit; }
   .js .reveal { opacity: 1; transform: none; }
   .hero-shot .frame { transform: none; }
 }
+
+/* moduły: nazwa nad korzyścią */
+.mod-k { display: block; padding: 0 26px; margin-bottom: 6px; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--pink-d); }
+
+/* wdrożenie */
+.deps { grid-template-columns: repeat(3, 1fr); margin-top: 48px; }
+.dep { background: var(--bg); border-radius: 18px; padding: 26px; }
+.dep h3 { color: var(--navy); }
+.dep p { color: var(--muted); margin: 10px 0 0; font-size: 16px; }
+.faq { margin: 48px auto 0; max-width: 860px; }
+.faq h3 { color: var(--navy); margin-bottom: 12px; }
+.faq details { border: 1px solid var(--line); border-radius: var(--r); background: #fff; margin-bottom: 10px; }
+.faq summary { cursor: pointer; padding: 16px 20px; font-weight: 700; color: var(--navy); list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: '+'; font-size: 22px; line-height: 1; color: var(--pink-d); transition: transform var(--dur-2) var(--ease-out); }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq summary:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; border-radius: var(--r); }
+.faq details p { margin: 0; padding: 0 20px 18px; color: var(--muted); }
+.cta-in p.mail { margin: 22px auto 0; font-size: 16px; }
+.cta-in p.mail a { color: #fff; font-weight: 700; }
+@media (max-width: 860px) { .deps { grid-template-columns: 1fr; } }

@@ -10,25 +10,25 @@
 
   const EN = {
     skip: 'Skip to content',
-    'nav.modules': 'Modules', 'nav.tour': 'Product tour', 'nav.security': 'Security', 'nav.roadmap': 'Roadmap',
+    'nav.modules': 'Modules', 'nav.tour': 'Product tour', 'nav.security': 'Security', 'nav.roadmap': 'Roadmap', 'nav.deploy': 'Deployment',
     'cta.demo': 'Book a demo', 'cta.tour': 'See how it works', 'cta.write': 'Contact us',
     'hero.eyebrow': 'For maternity ward front desks',
     'hero.title': 'Every room, every stay<br><span>and every payment in one place</span>',
-    'hero.lead': 'PlanoraMed organises the front desk: room calendar, stay reservations, billing and patient records. With encrypted national ID numbers, permissions and an audit log.',
+    'hero.lead': 'PlanoraMed organises the front desk: room calendar, stay reservations, billing and patient records. Installed on a server in your facility: patient data never leaves the hospital.',
     'hero.note': 'Screenshots from the working application, sample data.',
     'float.paid': 'Paid', 'float.stay': 'Stay in 2 rooms', 'float.stay2': 'billed together',
     'facts.1t': 'Encrypted PESEL', 'facts.1d': 'and masked on screen',
     'facts.2t': 'Audit log', 'facts.2d': 'who, what and when, cannot be deleted',
     'facts.3t': 'Two-factor sign-in', 'facts.3d': 'with recovery codes',
-    'facts.4t': 'Your server', 'facts.4d': 'data stays with the clinic',
+    'facts.4t': 'On your facility’s server', 'facts.4d': 'no cloud, data stays with you',
     'mod.eyebrow': 'Modules', 'mod.title': 'Everything the front desk needs',
     'mod.sub': 'Modules work together: a reservation appears in the calendar at once, a payment on the patient record, and every change in the log.',
-    'lb.close': 'Close', 'm1.t': 'Room booking', 'm1.d': 'A month-long calendar of all rooms, booking in a single form, a stay across several rooms billed together.',
-    'm2.t': 'Payments and billing', 'm2.d': 'Total, paid, due. Every night and add-on itemised, payment history, discounts, corrections and refunds with a full trail.',
-    'm3.t': 'Patient record', 'm3.d': 'All stays, expected delivery date and the total amount due. The PESEL number visible only to authorised staff.',
-    'm4.t': 'Documents and PDF', 'm4.d': 'Stay confirmation with clinic details and logo, and signature fields configured in settings.',
-    'm5.t': 'Import from Excel', 'm5.d': 'Move bookings from a spreadsheet: preview before saving, occupied rooms and duplicates flagged right away.',
-    'm6.t': 'Permissions and audit log', 'm6.d': 'Ready-made groups (front desk, billing, manager), per-person exceptions, an audit log with before and after values.',
+    'lb.close': 'Close', 'm1.k': 'Room calendar', 'm1.t': 'Free rooms at a glance', 'm1.d': 'A month-long calendar of all rooms, booking in a single form, a stay across several rooms billed together.',
+    'm2.k': 'Payments and billing', 'm2.t': 'Always know what is paid and what is left', 'm2.d': 'Total, paid, due. Every night and add-on itemised, payment history, discounts, corrections and refunds with a full trail.',
+    'm3.k': 'Patient record', 'm3.t': 'All of a patient’s stays in one place', 'm3.d': 'All stays, expected delivery date and the total amount due. The PESEL number visible only to authorised staff.',
+    'm4.k': 'Documents and PDF', 'm4.t': 'Stay confirmation ready to sign', 'm4.d': 'Stay confirmation with clinic details and logo, and signature fields configured in settings.',
+    'm5.k': 'Import from Excel', 'm5.t': 'Bookings from a spreadsheet, no retyping', 'm5.d': 'Move bookings from a spreadsheet: preview before saving, occupied rooms and duplicates flagged right away.',
+    'm6.k': 'Permissions and audit log', 'm6.t': 'Everyone sees only what they need', 'm6.d': 'Ready-made groups (front desk, billing, manager), per-person exceptions, an audit log with before and after values.',
     'mod.planned': 'Planned', 'mod.plannedSub': 'Modules we are developing next. No dates: we set the order together with clinics.',
     'p1.t': 'Additional nursing care', 'p1.d': 'A care service added to a stay, with a choice of midwife and a “My patients” view for staff.',
     'p2.t': 'Antenatal classes and other meetings', 'p2.d': 'Classes and dates, sign-ups with a seat limit and waiting list, attendance and payments.',
@@ -45,21 +45,31 @@
     'r1.e': 'Booking', 'r1.t': 'A form that does the maths', 'r1.a': 'Free days of the chosen room right next to it', 'r1.b': 'Room and add-on prices calculated as you type', 'r1.c': 'A second room in the same stay with one button',
     'r2.e': 'Billing', 'r2.t': 'What is paid, what is left', 'r2.a': 'Three numbers on top: total, paid, due', 'r2.b': 'Every night and add-on itemised', 'r2.c': 'Payments with the date and who received them',
     'r3.e': 'Moving from Excel', 'r3.t': 'Preview first, then import', 'r3.a': 'Columns matched by their headers', 'r3.b': 'Checking saves nothing', 'r3.c': 'Errors explained in plain language',
-    'sec.eyebrow': 'Security', 'sec.title': 'Patient data protected from day one',
+    'sec.eyebrow': 'Security', 'sec.title': 'Patient data under your facility’s control',
     'sec.1': 'PESEL encrypted in the database and masked on screen; the full number only with permission',
     'sec.2': 'Account lock after several failed attempts and two-factor sign-in',
     'sec.3': 'Permissions enforced by the server, not just hidden buttons',
     'sec.4': 'Audit log: who viewed and changed what, with before and after values',
-    'sec.5': 'Penetration tests and security tests with every release',
+    'sec.5': 'Automated security tests with every release: sign-in, permissions, PESEL and payments',
+    'dep.eyebrow': 'Deployment', 'dep.title': 'Installed on a server in your facility',
+    'dep.sub': 'PlanoraMed is not a cloud service. It is installed on the hospital’s or clinic’s own server, on its network. Staff work in the browser and the data stays on site.',
+    'dep1.t': 'Where the data lives', 'dep1.d': 'The database sits on the facility’s server; the browser connection is encrypted (HTTPS). The vendor has no access to the data unless the facility grants it.',
+    'dep2.t': 'Backups', 'dep2.d': 'The facility’s IT team makes database backups following the documentation. The PESEL encryption key is stored separately from the backups.',
+    'dep3.t': 'Updates', 'dep3.d': 'Every version comes with release notes and a pre-install checklist. Updating keeps all history: bookings, payments and the audit log stay.',
+    'faq.title': 'Questions from IT',
+    'faq1.q': 'What does the server need?', 'faq1.a': 'Node.js, a PostgreSQL database and a web server with HTTPS (a sample Caddy configuration is included). First-time setup is guided by an in-browser installer that switches itself off when finished.',
+    'faq2.q': 'Does PlanoraMed connect to the hospital information system (HIS)?', 'faq2.a': 'No. PlanoraMed works on its own. Existing bookings are moved over by importing an Excel (CSV) file, with a preview before saving.',
+    'faq3.q': 'What about GDPR?', 'faq3.a': 'Patient data stays on the server of the facility, which is its controller. The full set of GDPR documents (processing and safeguards description for the data protection officer) is being prepared before the first production deployment.',
+    'faq4.q': 'Who can see the PESEL number?', 'faq4.a': 'Only people with a separate permission. Everyone else sees it masked, and every reveal of the full number is logged.',
     'rm.eyebrow': 'Roadmap', 'rm.title': 'Where PlanoraMed is heading',
     'rm.done': 'Released', 'rm.now': 'In progress', 'rm.next': 'Next', 'rm.plan': 'Planned',
     'rm1.t': 'Foundations', 'rm1.d': 'Calendar, bookings, payments, encrypted PESEL, permissions, 2FA, import, multi-room stays',
     'rm2.t': 'Front desk comfort', 'rm2.d': 'New statistics, mouse-wheel calendar navigation, check-in from the arrival day',
-    'rm3.t': 'Production release', 'rm3.d': 'HTTPS on the clinic server, backups, GDPR documentation',
+    'rm3.t': 'IT department pack', 'rm3.d': 'Step-by-step installation, backups, GDPR documents for the data protection officer',
     'rm4.d': 'Choice of midwife, “My patients” view',
     'rm5.t': 'Antenatal classes', 'rm5.d': 'Classes, sign-ups with a seat limit, attendance',
     'rm.note': 'The plan may change; we set the order based on what clinics need.',
-    'cta.title': 'See PlanoraMed with your clinic’s data', 'cta.sub': 'We will walk you through the whole process: from booking, through billing, to the stay confirmation.',
+    'cta.title': 'See PlanoraMed with your clinic’s data', 'cta.mail': 'or directly:', 'cta.sub': 'We will walk you through the whole process: from booking, through billing, to the stay confirmation.',
     foot: 'Screenshots come from the application with sample data. The interface is in Polish.',
     'alt.calendar': 'PlanoraMed room calendar: eight rooms over December with coloured bars for patient stays.',
     'alt.reserve': 'New booking form with patient, room and dates, availability calendar and a summary of 1215 PLN.',
@@ -120,7 +130,7 @@
   }), { rootMargin: '0px 0px -8% 0px', threshold: .12 });
   $$('.reveal').forEach((el) => {
     const sib = [...el.parentElement.children].filter((c) => c.classList.contains('reveal'));
-    if (el.closest('.mods, .plans, .facts-in, .road, .checks')) el.style.setProperty('--d', Math.min(sib.indexOf(el), 6) * 80 + 'ms');
+    if (el.closest('.mods, .deps, .plans, .facts-in, .road, .checks')) el.style.setProperty('--d', Math.min(sib.indexOf(el), 6) * 80 + 'ms');
     io.observe(el);
   });
   // zabezpieczenie: po skoku (link w menu, odświeżenie w połowie strony) pokaż wszystko, co jest już nad dolną krawędzią ekranu
@@ -176,14 +186,14 @@
   const spy = new IntersectionObserver((ents) => ents.forEach((e) => {
     if (e.isIntersecting) navLinks.forEach((a) => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
   }), { rootMargin: '-45% 0px -50% 0px' });
-  $$('#moduly, #pokaz, #bezpieczenstwo, #plan').forEach((s) => spy.observe(s));
+  $$('#moduly, #pokaz, #bezpieczenstwo, #wdrozenie, #plan').forEach((s) => spy.observe(s));
 
   // powiększenie wycinka ekranu po kliknięciu; Esc, przycisk i kliknięcie w tło zamykają
   const lb = $(".lb"), lbImg = $(".lb img"), lbTitle = $("#lb-title");
   let lbFrom = null;
   $$(".shot").forEach((b) => b.addEventListener("click", () => {
     lbFrom = b;
-    const title = b.closest(".mod").querySelector("h3").textContent;
+    const m = b.closest(".mod"), title = (m.querySelector(".mod-k") || m.querySelector("h3")).textContent;
     lbTitle.textContent = title; lbImg.src = b.dataset.full; lbImg.alt = title;
     lb.showModal();
   }));
