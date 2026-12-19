@@ -10,7 +10,7 @@
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/favicon-180.png">
 <link rel="preload" href="assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=16">
+<link rel="stylesheet" href="styles.css?v=17">
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">Przejdź do treści</a>
@@ -56,7 +56,7 @@
           <img src="assets/img/full-kalendarz.png" width="1920" height="1080" alt="" data-i18n-alt="alt.calendar" fetchpriority="high">
         </div>
       </div>
-      <p class="note" data-i18n="hero.note">Projekt w rozwoju. Zrzuty z działającej aplikacji, dane przykładowe.</p>
+      <p class="note" data-i18n="hero.note">Wersja beta, jeszcze nie do pracy na prawdziwych danych pacjentek. Zrzuty z działającej aplikacji, dane przykładowe.</p>
     </div>
   </section>
 
@@ -166,7 +166,7 @@
           <li class="reveal" data-i18n="sec.2">Blokada konta po kilku błędnych próbach i logowanie dwuetapowe</li>
           <li class="reveal" data-i18n="sec.3">Uprawnienia sprawdzane przez serwer, nie tylko ukryte przyciski</li>
           <li class="reveal" data-i18n="sec.4">Dziennik: kto co oglądał i zmieniał, z wartościami przed i po</li>
-          <li class="reveal" data-i18n="sec.5">Automatyczne testy bezpieczeństwa przy każdym wydaniu: logowanie, uprawnienia, PESEL i płatności</li>
+          <li class="reveal" data-i18n="sec.5">Automatyczne testy bezpieczeństwa przy każdym wydaniu: wejście bez logowania i bez uprawnień, sesja po wylogowaniu i zmianie hasła, ochrona przed CSRF i wstrzyknięciem SQL, pełny PESEL nigdy w listach ani komunikatach błędów, wpłat nie da się zmienić ani usunąć</li>
         </ul>
       </div>
       <div class="pic reveal"><img src="assets/img/c-logowanie.png" alt="" data-i18n-alt="alt.login" loading="lazy" width="2040" height="2500"></div>
@@ -179,11 +179,12 @@
       <p class="eyebrow reveal" data-i18n="dep.eyebrow">Wdrożenie</p>
       <h2 class="reveal" data-i18n="dep.title">Instalacja na serwerze w placówce</h2>
       <p class="sub reveal" data-i18n="dep.sub">PlanoraMed nie jest usługą w chmurze. Aplikację instaluje się na serwerze szpitala lub kliniki, w jej sieci. Recepcja pracuje w przeglądarce, a dane zostają na miejscu.</p>
+      <p class="beta-note reveal" data-i18n-html="dep.beta"><b>Obecna wersja to beta.</b> Służy do testów i pokazów na danych przykładowych, nie do pracy na prawdziwych danych pacjentek. Do tego potrzebne jest wydanie stabilne z kompletem dokumentów RODO dla inspektora ochrony danych (v2.0 w planie rozwoju).</p>
       <div class="grid deps">
         <article class="dep reveal"><h3 data-i18n="dep4.t">Kto instaluje</h3><p data-i18n="dep4.d">Instalujemy system razem z działem IT placówki albo dział IT robi to sam, według instrukcji krok po kroku.</p></article>
         <article class="dep reveal"><h3 data-i18n="dep5.t">Szkolenie personelu</h3><p data-i18n="dep5.d">Przy wdrożeniu szkolimy recepcję. Zostają instrukcje i ulotki do druku: logowanie, rezerwacje, rozliczenia, PESEL.</p><a class="dep-link" href="assets/PlanoraMed-poradnik-recepcji.pdf" target="_blank" rel="noopener" data-i18n="dep5.link">Zobacz poradnik dla recepcji (PDF)</a></article>
         <article class="dep reveal"><h3 data-i18n="dep6.t">Dokumentacja dla IT</h3><p data-i18n="dep6.d">Instalacja, kopie zapasowe, klucze szyfrujące i lista kontrolna po instalacji w jednym miejscu.</p></article>
-        <article class="dep reveal"><h3 data-i18n="dep1.t">Gdzie są dane</h3><p data-i18n="dep1.d">Baza danych na serwerze placówki, połączenie z przeglądarką szyfrowane (HTTPS). Producent nie ma dostępu do danych, jeśli placówka sama go nie udzieli.</p></article>
+        <article class="dep reveal"><h3 data-i18n="dep1.t">Gdzie są dane</h3><p data-i18n="dep1.d">Baza danych na serwerze placówki, połączenie z przeglądarką szyfrowane (HTTPS). Producent nie ma stałego dostępu do danych.</p></article>
         <article class="dep reveal"><h3 data-i18n="dep2.t">Kopie zapasowe</h3><p data-i18n="dep2.d">Kopie bazy robi dział IT placówki według instrukcji z dokumentacji. Klucz szyfrujący PESEL przechowuje się osobno od kopii bazy.</p></article>
         <article class="dep reveal"><h3 data-i18n="dep3.t">Aktualizacje</h3><p data-i18n="dep3.d">Każda wersja ma opis zmian i listę kroków przed instalacją. Aktualizacja nie usuwa historii: rezerwacje, wpłaty i dziennik zostają.</p></article>
       </div>
@@ -194,6 +195,7 @@
         <details><summary data-i18n="faq3.q">A RODO?</summary><p data-i18n="faq3.a">Dane pacjentek zostają na serwerze placówki, która jest ich administratorem. Samo to nie zapewnia zgodności z RODO: potrzebne są też zasady po stronie placówki, np. upoważnienia dla personelu i rejestr czynności przetwarzania. PlanoraMed daje do tego narzędzia: szyfrowany PESEL, uprawnienia i dziennik zmian. Opis przetwarzania i zabezpieczeń dla inspektora ochrony danych przygotowujemy przed pierwszym wdrożeniem produkcyjnym.</p></details>
         <details><summary data-i18n="faq5.q">Czy PESEL jest obowiązkowy?</summary><p data-i18n="faq5.a">Nie, domyślnie jest opcjonalny. Placówka sama decyduje w Parametrach: pole PESEL może być wymagane, opcjonalne albo całkiem wyłączone, wtedy znika z formularzy.</p></details>
         <details><summary data-i18n="faq6.q">Jak wygląda szkolenie personelu?</summary><p data-i18n-html="faq6.a">Przy wdrożeniu szkolimy recepcję na stanowisku. Zostaje poradnik ze zrzutami ekranów i ulotki do druku: logowanie, nowa rezerwacja, rozliczenia, PESEL. <a class="dep-link" href="assets/PlanoraMed-poradnik-recepcji.pdf" target="_blank" rel="noopener">Pobierz poradnik dla recepcji (PDF)</a></p></details>
+        <details><summary data-i18n="faq7.q">Jak wygląda pomoc serwisowa?</summary><p data-i18n="faq7.a">Producent nie ma stałego dostępu do serwera ani danych. Gdy placówka zgłosi problem, pomoc odbywa się na jej zasadach: przez połączenie zdalne, które udostępnia dział IT, na czas zgłoszenia, na koncie nadanym przez administratora placówki, z ograniczonymi uprawnieniami. Każda czynność w aplikacji trafia do dziennika. Zasady takiego dostępu opisuje umowa powierzenia przetwarzania danych.</p></details>
         <details><summary data-i18n="faq4.q">Kto ma dostęp do PESEL?</summary><p data-i18n="faq4.a">Tylko osoby z osobnym uprawnieniem. Pozostali widzą numer zamaskowany, a każde odkrycie pełnego numeru trafia do dziennika.</p></details>
       </div>
     </div>
@@ -228,7 +230,7 @@
   <section class="sec cta" id="kontakt">
     <div class="wrap cta-in reveal">
       <h2 data-i18n="cta.title">PlanoraMed powstaje teraz</h2>
-      <p data-i18n="cta.sub">To projekt w trakcie rozwoju. Masz pytanie, uwagę albo pomysł, co powinno w nim się znaleźć? Napisz do nas.</p>
+      <p data-i18n="cta.sub">To projekt w trakcie rozwoju, obecnie w wersji beta. Masz pytanie, uwagę albo pomysł, co powinno w nim się znaleźć? Napisz do nas.</p>
       <a class="btn light" data-contact href="mailto:planoramed@gmail.com?subject=PlanoraMed" data-i18n="cta.write">Napisz do nas</a>
       <p class="mail"><span data-i18n="cta.addr">Adres:</span> <b>planoramed@gmail.com</b> <button type="button" class="linkbtn" data-copy="planoramed@gmail.com" data-i18n="cta.copy">kopiuj</button> <span role="status" aria-live="polite" data-copied></span></p>
     </div>
@@ -248,6 +250,6 @@
     <span data-i18n="foot">Zrzuty ekranu pochodzą z aplikacji z danymi przykładowymi. Interfejs w języku polskim.</span>
   </div>
 </footer>
-<script src="app.js?v=19"></script>
+<script src="app.js?v=20"></script>
 </body>
 </html>

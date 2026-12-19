@@ -250,3 +250,4 @@ a { color: inherit; }
 .dep-link { display: inline-block; margin-top: 12px; font-weight: 700; color: var(--navy); text-decoration: underline; text-underline-offset: 3px; }
 .dep-link:hover { color: var(--pink-d); }
 .faq .dep-link { margin-top: 0; }
+.beta-note { max-width: 860px; margin: 24px auto 0; padding: 14px 18px; border: 1px solid #f3c98b; border-radius: 14px; background: #fff6e6; color: var(--ink); font-size: 15px; line-height: 1.55; text-align: center; }
